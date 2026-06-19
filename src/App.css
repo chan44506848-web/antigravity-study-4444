@@ -1,0 +1,362 @@
+/* App.css */
+
+/* App 레이아웃 */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.app-title {
+  font-family: 'Georgia', 'Noto Serif KR', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #3C3730;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.app-subtitle {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.95rem;
+  color: #8C8273;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.app-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section-divider {
+  border: 0;
+  height: 1px;
+  background-color: #E5DFD6;
+  margin: 8px 0;
+}
+
+.app-footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #A69D90;
+  margin-top: 40px;
+}
+
+/* 기록 추가 폼 */
+.record-form {
+  background-color: #FFFFFF;
+  border: 1px solid #E5DFD6;
+  border-radius: 8px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #5C554C;
+  letter-spacing: 0.5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #D6CEC2;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: #FCFAF7;
+  color: #3C3730;
+  transition: border-color 0.2s, background-color 0.2s;
+  outline: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus {
+  border-color: #A69D90;
+  background-color: #FFFFFF;
+}
+
+.form-group input[type="text"]::placeholder {
+  color: #BDB5A8;
+}
+
+.form-group .error-input {
+  border-color: #D35D47 !important;
+  background-color: #FFF9F8;
+}
+
+.error-message {
+  font-size: 0.8rem;
+  color: #D35D47;
+  margin-top: 2px;
+}
+
+/* 구분 선택 버튼 그룹 */
+.type-toggle-group {
+  gap: 10px;
+}
+
+.type-toggle-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 11px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #FAF7F2;
+  border: 1px solid #D6CEC2;
+  color: #70685C;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 활성화 상태 (책: Indigo #3B5A7A, 영화: Terracotta #C8714A) */
+.toggle-btn.book-btn.active {
+  background-color: #3B5A7A;
+  border-color: #3B5A7A;
+  color: #FFFFFF;
+}
+
+.toggle-btn.movie-btn.active {
+  background-color: #C8714A;
+  border-color: #C8714A;
+  color: #FFFFFF;
+}
+
+/* 호버 상태 */
+.toggle-btn:not(.active):hover {
+  background-color: #EFECE6;
+  border-color: #C2B8A8;
+  color: #3C3730;
+}
+
+/* 저장 버튼 */
+.submit-button {
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #5C554C; /* 차분하고 진한 색 */
+  border: 1px solid #5C554C;
+  color: #FFFFFF;
+  margin-top: 4px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: 1px;
+}
+
+.submit-button:hover {
+  background-color: #47413A;
+  border-color: #47413A;
+}
+
+/* 필터 탭 */
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filter-tab {
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: none;
+  border: 1px solid #E5DFD6;
+  border-radius: 20px;
+  color: #7C7365;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.filter-tab:hover {
+  border-color: #A69D90;
+  color: #3C3730;
+}
+
+.filter-tab.active {
+  background-color: #FFFDF9;
+  border-color: #7C7365;
+  color: #3C3730;
+  font-weight: 600;
+}
+
+/* 빈 상태 표시 */
+.empty-state {
+  background-color: #FFFDF9;
+  border: 1px dashed #D6CEC2;
+  border-radius: 8px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.empty-state p {
+  font-family: 'Georgia', 'Noto Serif KR', serif;
+  font-size: 1.1rem;
+  color: #7C7365;
+  margin: 0 0 6px 0;
+  font-weight: 600;
+}
+
+.empty-state span {
+  font-size: 0.85rem;
+  color: #A69D90;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 기록 목록 카드 */
+.record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.record-card {
+  position: relative;
+  background-color: #FFFFFF;
+  border: 1px solid #E5DFD6;
+  border-radius: 8px;
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.record-card:hover {
+  border-color: #D6CEC2;
+}
+
+/* 좌측 컬러 구분 바 */
+.card-accent-bar {
+  width: 6px;
+  flex-shrink: 0;
+}
+
+.book-bar {
+  background-color: #3B5A7A;
+}
+
+.movie-bar {
+  background-color: #C8714A;
+}
+
+.card-body {
+  flex-grow: 1;
+  padding: 18px 48px 18px 20px; /* 우측 삭제버튼 공간 확보 */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.type-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.book-badge {
+  background-color: rgba(59, 90, 122, 0.08);
+  color: #3B5A7A;
+  border: 1px solid rgba(59, 90, 122, 0.2);
+}
+
+.movie-badge {
+  background-color: rgba(200, 113, 74, 0.08);
+  color: #C8714A;
+  border: 1px solid rgba(200, 113, 74, 0.2);
+}
+
+.record-date {
+  font-size: 0.75rem;
+  color: #A69D90;
+  letter-spacing: 0.2px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.record-title {
+  font-family: 'Georgia', 'Noto Serif KR', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2D2A26;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.record-review {
+  font-family: 'Georgia', 'Noto Serif KR', serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: #5C554C;
+  margin: 0;
+  line-height: 1.45;
+  letter-spacing: -0.2px;
+}
+
+/* 삭제 버튼 (우측 X) */
+.delete-button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #C2B8A8;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #FAF7F2;
+  color: #D35D47;
+}
+
+/* 반응형 모바일 */
+@media (max-width: 480px) {
+  .record-form {
+    padding: 18px;
+  }
+  .card-body {
+    padding: 16px 40px 16px 16px;
+  }
+  .app-title {
+    font-size: 1.9rem;
+  }
+}
